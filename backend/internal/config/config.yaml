@@ -1,0 +1,41 @@
+server:
+  address:     ":8090"
+
+logger:
+  level : "all"
+  stdout: true
+
+ai:
+  arkApiKey: ""
+  arkModel: "doubao-seed-1-6-thinking-250715"
+  arkEmbeddingModel: "doubao-embedding-text-240715"
+  milvusAddr: "127.0.0.1:19530"
+  milvusCollection: "test"
+  searchApiKey: "" # google seach apikey, URL: https://www.searchapi.io/
+  pexelsApiKey: "" # URL: https://www.pexels.com/zh-cn/api/key/
+  mcpApiKey: "xxx"
+  scoreThreshold: 0.97 
+  topK: 2
+  cozeloopWorkspaceId: "" # arkmodel token trace
+  cozeloopApiToken: ""
+
+database:
+    dns: "mysql:root:123456@tcp(127.0.0.1:3306)/test"
+    role: "master"
+    debug: true
+    prefix: ""
+    dryRun: false
+    charset: "utf8"
+    protocol: "tcp"
+    timezone: "Local"
+    maxIdle: 10                 # (可选)连接池最大闲置的连接数(默认10)
+    maxOpen: 100                # (可选)连接池最大打开的连接数(默认无限制)
+    maxLifetime: "30s"          # (可选)连接对象可重复使用的时间长度(默认30秒)
+
+redis:
+    dns: "redis://127.0.0.1:6379"
+    db: 0
+    maxIdle: 10
+    maxOpen: 100
+    maxLifetime: "30s"
+    password: "123456"
